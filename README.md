@@ -11,7 +11,7 @@ I lead a 65+ person organization building the data platforms, high-performance c
 | Paper | Venue | Highlights |
 |---|---|---|
 | [Efficient Large Scale Language Modeling with Mixtures of Experts](https://aclanthology.org/2022.emnlp-main.804/) | EMNLP 2022 | Sparse MoE scaling up to 1.1T parameters |
-| [Few-shot Learning with Multilingual Generative Language Models (XGLM)](https://aclanthology.org/2022.emnlp-main.616/) | EMNLP 2022 | 7.5B multilingual LMs across 20+ languages |
+| [Few-shot Learning with Multilingual Generative Language Models (XLMG)](https://aclanthology.org/2022.emnlp-main.616/) | EMNLP 2022 | 7.5B multilingual LMs across 20+ languages |
 | [OPT-IML: Scaling Language Model Instruction Meta Learning](https://arxiv.org/abs/2212.12017) | arXiv 2022 | Instruction meta-learning up to 175B across 2,000 tasks |
 
 #### Hands-On Work
