@@ -2,7 +2,7 @@
 
 Director, AI Research (Data Engineering, Data Science & TPM) at **Meta AI (FAIR)** and **Meta Superintelligence Labs**.
 
-I lead a 65+ person organization building the data platforms, high-performance compute environments, and evaluation infrastructure behind frontier models—shipping open-source releases including **Muse Open** and **Glimmer**.
+I lead teams building the data platforms, high-performance compute environments, and evaluation infrastructure behind frontier models—shipping open-source releases including **Muse Open** and **Glimmer**.
 
 ---
 
